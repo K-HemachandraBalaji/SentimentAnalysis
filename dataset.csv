@@ -1,0 +1,21 @@
+text,sentiment
+"I love this product",positive
+"This is an amazing experience",positive
+"The movie was fantastic",positive
+"I am very happy today",positive
+"The service was excellent",positive
+"I really enjoyed this",positive
+"This product is wonderful",positive
+"Everything is perfect",positive
+"I hate this product",negative
+"This is a terrible experience",negative
+"The movie was boring",negative
+"I am very disappointed",negative
+"The service was poor",negative
+"I really disliked this",negative
+"This product is useless",negative
+"Everything is horrible",negative
+"I am feeling great",positive
+"What a beautiful day",positive
+"This is the worst day",negative
+"I am not satisfied",negative
